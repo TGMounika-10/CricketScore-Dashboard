@@ -1,0 +1,168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1540747913346-19e32dc3e97e");
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* Main Card */
+
+.container{
+    width:100%;
+    max-width:520px;
+
+    padding:32px;
+    border-radius:20px;
+
+    background:rgba(12, 20, 16, 0.82);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:0 8px 24px rgba(0,0,0,0.25);
+
+    color:#f5f5f5;
+}
+
+/* Heading */
+
+.container h2{
+    text-align:center;
+    font-size:32px;
+    font-weight:600;
+    margin-bottom:28px;
+    color:#dfeee5;
+    letter-spacing:1px;
+}
+
+/* Score Cards */
+
+.score-board{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.score-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:16px 18px;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.05);
+}
+
+.score-item h3{
+    font-size:20px;
+    font-weight:500;
+    color:#d8ddd9;
+}
+
+.score-item span{
+    font-size:24px;
+    font-weight:600;
+    color:#4c9a74;
+}
+
+/* Buttons */
+
+.btn-group{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+    gap:14px;
+
+    margin-top:28px;
+}
+
+.btn-group1{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+    gap:14px;
+
+    margin-top:28px;
+}
+
+.btn-group1 button{
+    background:#c02323;
+}
+
+
+
+button{
+    padding:12px 18px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#498166;
+
+    color:white;
+
+    font-size:16px;
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:0.25s ease;
+}
+
+button:hover{
+    background:#427d62;
+    transform:translateY(-2px);
+}
+
+/* Wicket Button */
+
+
+
+.btn-group1 button:hover{
+    background:#720303;
+    color: rgb(161, 119, 10);
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    .container{
+        padding:24px;
+    }
+
+    .container h2{
+        font-size:26px;
+    }
+
+    .score-item h3{
+        font-size:18px;
+    }
+
+    .score-item span{
+        font-size:22px;
+    }
+
+    button{
+        font-size:15px;
+        padding:11px;
+    }
+}
